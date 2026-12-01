@@ -13,6 +13,10 @@ const observe_1 = require("@nestjs/observe");
 const app_controller_1 = require("./app.controller");
 const app_service_1 = require("./app.service");
 const prisma_module_1 = require("./prisma/prisma.module");
+const genres_module_1 = require("./genres/genres.module");
+const books_module_1 = require("./books/books.module");
+const users_module_1 = require("./users/users.module");
+const auth_module_1 = require("./auth/auth.module");
 _a = (0, observe_1.createObserveModule)(), exports.ObserveModule = _a.ObserveModule, exports.ObserveInstrument = _a.ObserveInstrument;
 let AppModule = class AppModule {
 };
@@ -26,6 +30,10 @@ exports.AppModule = AppModule = __decorate([
                 serviceId: 'api',
             }),
             prisma_module_1.PrismaModule,
+            genres_module_1.GenresModule,
+            books_module_1.BooksModule,
+            users_module_1.UsersModule,
+            auth_module_1.AuthModule,
         ],
         controllers: [app_controller_1.AppController],
         providers: [app_service_1.AppService],
