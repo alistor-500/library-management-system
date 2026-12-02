@@ -7,32 +7,32 @@ export declare class BooksController {
     constructor(booksService: BooksService);
     create(dto: CreateBookDto): Promise<{
         genre: {
-            id: number;
             name: string;
+            id: number;
         };
     } & {
+        id: number;
+        genreId: number;
         title: string;
         author: string;
         isbn: string | null;
         publishedYear: number | null;
         copiesAvailable: number;
-        id: number;
-        genreId: number;
     }>;
     findAll(query: QueryBooksDto): Promise<{
         data: ({
             genre: {
-                id: number;
                 name: string;
+                id: number;
             };
         } & {
+            id: number;
+            genreId: number;
             title: string;
             author: string;
             isbn: string | null;
             publishedYear: number | null;
             copiesAvailable: number;
-            id: number;
-            genreId: number;
         })[];
         meta: {
             total: number;
@@ -43,44 +43,44 @@ export declare class BooksController {
     }>;
     findOne(id: number): Promise<{
         genre: {
-            id: number;
             name: string;
+            id: number;
         };
     } & {
+        id: number;
+        genreId: number;
         title: string;
         author: string;
         isbn: string | null;
         publishedYear: number | null;
         copiesAvailable: number;
-        id: number;
-        genreId: number;
     }>;
     update(id: number, dto: UpdateBookDto): Promise<{
         genre: {
-            id: number;
             name: string;
+            id: number;
         };
     } & {
+        id: number;
+        genreId: number;
         title: string;
         author: string;
         isbn: string | null;
         publishedYear: number | null;
         copiesAvailable: number;
-        id: number;
-        genreId: number;
     }>;
     remove(id: number): Promise<{
         genre: {
-            id: number;
             name: string;
+            id: number;
         };
     } & {
+        id: number;
+        genreId: number;
         title: string;
         author: string;
         isbn: string | null;
         publishedYear: number | null;
         copiesAvailable: number;
-        id: number;
-        genreId: number;
     }>;
 }
