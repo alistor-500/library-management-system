@@ -17,6 +17,8 @@ const genres_module_1 = require("./genres/genres.module");
 const books_module_1 = require("./books/books.module");
 const users_module_1 = require("./users/users.module");
 const auth_module_1 = require("./auth/auth.module");
+const borrow_requests_module_1 = require("./borrow-requests/borrow-requests.module");
+const bookings_module_1 = require("./bookings/bookings.module");
 _a = (0, observe_1.createObserveModule)(), exports.ObserveModule = _a.ObserveModule, exports.ObserveInstrument = _a.ObserveInstrument;
 let AppModule = class AppModule {
 };
@@ -34,6 +36,8 @@ exports.AppModule = AppModule = __decorate([
             books_module_1.BooksModule,
             users_module_1.UsersModule,
             auth_module_1.AuthModule,
+            borrow_requests_module_1.BorrowRequestsModule,
+            bookings_module_1.BookingsModule,
         ],
         controllers: [app_controller_1.AppController],
         providers: [app_service_1.AppService],
